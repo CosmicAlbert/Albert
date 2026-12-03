@@ -265,12 +265,6 @@ hr {
     border-radius: 7px;
     border: 1px solid #d5e5d5;
     display: block;
-    cursor: zoom-in;
-    transition: transform 0.2s ease;
-}
-
-.project-preview:hover {
-    transform: scale(1.03);
 }
 
 .table-toolbar {
@@ -334,48 +328,6 @@ hr {
 .retry-btn:hover {
     background-color: white;
     color: #31914b;
-}
-
-
-.image-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    background-color: rgba(0, 0, 0, 0.9);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 50px 20px;
-}
-
-.image-modal img {
-    max-width: 90%;
-    max-height: 80vh;
-    object-fit: contain;
-    border-radius: 8px;
-}
-
-#image-caption {
-    color: white;
-    font-size: 16px;
-    margin-top: 15px;
-    text-align: center;
-}
-
-.close-modal {
-    position: absolute;
-    top: 15px;
-    right: 30px;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 40px;
-    cursor: pointer;
-}
-
-.close-modal:hover {
-    color: #70c987;
 }
 
 
@@ -704,15 +656,6 @@ body.dark-mode #theme-toggle:hover {
         max-height: 200px;
     }
 
-    .image-modal img {
-        max-width: 100%;
-        max-height: 75vh;
-    }
-
-    .close-modal {
-        top: 5px;
-        right: 15px;
-    }
 
     body.dark-mode .data-table tr {
         border-bottom-color: #344b39;

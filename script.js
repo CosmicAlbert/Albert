@@ -132,47 +132,6 @@ dataRetry.addEventListener("click", loadProjects);
 loadProjects();
 
 
-const imageModal = document.getElementById("image-modal");
-const enlargedImage = document.getElementById("enlarged-image");
-const imageCaption = document.getElementById("image-caption");
-const closeModal = document.getElementById("close-modal");
-
-function openImage(image) {
-    enlargedImage.src = image.src;
-    enlargedImage.alt = image.alt;
-    imageCaption.textContent = image.alt;
-
-    imageModal.classList.remove("is-hidden");
-}
-
-function hideImage() {
-    imageModal.classList.add("is-hidden");
-    enlargedImage.src = "";
-}
-
-dataBody.addEventListener("click", (event) => {
-    const image = event.target.closest(".project-preview");
-
-    if (image) {
-        openImage(image);
-    }
-});
-
-closeModal.addEventListener("click", hideImage);
-
-imageModal.addEventListener("click", (event) => {
-    if (event.target === imageModal) {
-        hideImage();
-    }
-});
-
-document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-        hideImage();
-    }
-});
-
-
 
 $(function () {
 
