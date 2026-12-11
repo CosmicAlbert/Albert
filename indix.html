@@ -19,6 +19,7 @@
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#data">Data</a>
+            <a href="#ajax-data">AJAX Data</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
             <button id="theme-toggle" type="button">Dark Mode</button>
@@ -28,16 +29,11 @@
     <main>
 
         <section class="hero">
-
             <div class="hero-text">
-
                 <p class="intro">HELLO, WELCOME TO MY WEBSITE</p>
                 <hr>
-
                 <h1>Hi, I'm Nabot Albert</h1>
-
                 <h3>Computer Science Student and Aspiring Software Developer</h3>
-
                 <p>
                     I'm a Computer Science student at NUST who enjoys
                     programming, learning new technologies and building
@@ -48,19 +44,16 @@
                     <a href="#projects" class="btn">See my projects</a>
                     <a href="#contact" class="btn">Get in touch</a>
                 </div>
-
             </div>
 
             <div class="hero-image">
                 <img src="Profile.jpeg" alt="Photo of Nabot Albert">
             </div>
-
         </section>
 
         <hr>
 
         <section id="about">
-
             <h2>About Me</h2>
 
             <div class="card">
@@ -75,13 +68,11 @@
                     and gain experience working on real-world systems.
                 </p>
             </div>
-
         </section>
 
         <hr>
 
         <section id="skills">
-
             <h2>Skills</h2>
 
             <div class="card">
@@ -98,23 +89,21 @@
                     <li>Dart</li>
                 </ul>
             </div>
-
         </section>
 
         <hr>
 
         <section id="data">
-
             <h2>Project Table</h2>
 
             <p>
-                This table shows images of some of the projects I have worked on, along with their descriptions.
+                This table shows images of some of the projects I have worked on,
+                along with their descriptions.
             </p>
 
             <div class="card table-card">
 
                 <div class="table-toolbar">
-
                     <input
                         type="search"
                         id="data-search"
@@ -123,25 +112,18 @@
                     >
 
                     <span id="data-count"></span>
-
                 </div>
 
                 <div id="data-status" class="data-status" role="status">
                     <span id="data-message">Loading projects...</span>
 
-                    <button
-                        type="button"
-                        id="data-retry"
-                        class="retry-btn is-hidden"
-                    >
+                    <button type="button" id="data-retry" class="retry-btn is-hidden">
                         Try again
                     </button>
                 </div>
 
                 <div class="table-wrapper">
-
                     <table class="data-table is-hidden" id="data-table">
-
                         <thead>
                             <tr>
                                 <th>Project</th>
@@ -151,19 +133,114 @@
                         </thead>
 
                         <tbody id="data-body"></tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="ajax-data">
+            <h2>Software Development Technologies</h2>
+
+            <p>
+                Explore JavaScript packages and tools used across the software
+                development ecosystem. This table loads live results from
+                the npm Registry API.
+            </p>
+
+            <div class="card ajax-card">
+
+                <div class="ajax-toolbar">
+
+                    <input
+                        type="search"
+                        id="technology-search"
+                        placeholder="Search technologies..."
+                        aria-label="Search technologies"
+                    >
+
+                    <select id="technology-category" aria-label="Filter by category">
+                        <option value="">All categories</option>
+                    </select>
+
+                    <select id="technology-sort" aria-label="Sort technologies">
+                        <option value="name-asc">Name: A to Z</option>
+                        <option value="name-desc">Name: Z to A</option>
+                    </select>
+
+                    <button type="button" id="refresh-technologies" class="retry-btn">
+                        Refresh data
+                    </button>
+
+                </div>
+
+                <div id="technology-status" class="data-status" role="status">
+                    <span id="technology-message">
+                        Loading developer technologies...
+                    </span>
+
+                    <button type="button" id="technology-retry" class="retry-btn is-hidden">
+                        Try again
+                    </button>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table class="data-table ajax-table is-hidden" id="technology-table">
+
+                        <thead>
+                            <tr>
+                                <th>Technology / Package</th>
+                                <th>Category</th>
+                                <th>Latest Version</th>
+                                <th>Description</th>
+                                <th>npm</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="technology-body"></tbody>
 
                     </table>
 
                 </div>
 
-            </div>
+                <div class="pagination is-hidden" id="technology-pagination">
 
+                    <button type="button" id="technology-previous" class="page-btn">
+                        Previous
+                    </button>
+
+                    <span id="technology-page-info">Page 1 of 1</span>
+
+                    <button type="button" id="technology-next" class="page-btn">
+                        Next
+                    </button>
+
+                </div>
+
+                <p class="api-note">
+                    Data source:
+
+                    <a
+                        href="https://api-docs.npmjs.com/"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        npm Registry API
+                    </a>.
+
+                    Results are JavaScript-related packages published to npm;
+                    package popularity and quality can vary.
+                </p>
+
+            </div>
         </section>
 
         <hr>
 
         <section id="projects">
-
             <h2>My Projects</h2>
 
             <p>Here are some of the projects I have worked on.</p>
@@ -175,19 +252,15 @@
                     <img src="phish-guard.jpeg" alt="Phish Guard application screenshot">
 
                     <div class="project-info">
-
                         <h3>Phish Guard</h3>
 
                         <p class="project-type">Mobile Application</p>
 
                         <p>
-                            Phish Guard is a Flutter-based application
-                            designed to help users detect phishing attacks
-                            in emails and SMS messages.
-
-                            It uses AI-assisted analysis to identify
-                            suspicious messages, highlight warning signs
-                            and help users stay safe online.
+                            Phish Guard is a Flutter-based application designed to help
+                            users detect phishing attacks in emails and SMS messages.
+                            It uses AI-assisted analysis to identify suspicious messages,
+                            highlight warning signs and help users stay safe online.
                         </p>
 
                         <div class="tech">
@@ -195,7 +268,6 @@
                             <span>Dart</span>
                             <span>AI</span>
                         </div>
-
                     </div>
 
                 </div>
@@ -205,19 +277,15 @@
                     <img src="greg-analytics.jpeg" alt="Greg Analytics dashboard screenshot">
 
                     <div class="project-info">
-
                         <h3>Greg Analytics</h3>
 
                         <p class="project-type">Analytics Application</p>
 
                         <p>
-                            Greg Analytics is an exercise tracking and
-                            analytics tool designed to help users monitor
-                            their physical activities and performance.
-
-                            It provides an overview of exercise progress,
-                            important metrics and performance information
-                            to help users understand their activity.
+                            Greg Analytics is an exercise tracking and analytics tool
+                            designed to help users monitor their physical activities
+                            and performance. It provides an overview of exercise progress,
+                            important metrics and performance information.
                         </p>
 
                         <div class="tech">
@@ -225,13 +293,11 @@
                             <span>Data Tracking</span>
                             <span>Dashboard</span>
                         </div>
-
                     </div>
 
                 </div>
 
             </div>
-
         </section>
 
     </main>
@@ -239,12 +305,13 @@
     <footer>
 
         <section id="contact">
-
             <h2>Contact</h2>
 
             <p>
                 Email:
-                <a href="mailto:nabottuhafeni@gmail.com">nabottuhafeni@gmail.com</a>
+                <a href="mailto:nabottuhafeni@gmail.com">
+                    nabottuhafeni@gmail.com
+                </a>
             </p>
 
             <p>
@@ -254,14 +321,17 @@
 
             <p>
                 GitHub:
-                <a href="https://github.com/" target="_blank" rel="noopener">My GitHub</a>
+                <a href="https://github.com/CosmicAlbert" target="_blank" rel="noopener">
+                    My GitHub
+                </a>
             </p>
 
             <p>
                 LinkedIn:
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">My LinkedIn</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+                    My LinkedIn
+                </a>
             </p>
-
         </section>
 
         <p>&copy; <span id="year"></span> Nabot Albert</p>
